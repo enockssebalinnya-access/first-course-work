@@ -1,0 +1,87 @@
+body{
+    background-image: url(back.jpeg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+h2{
+    background-color: black;
+    color: white;
+    padding: 20px 30px 10px 30px;
+    text-shadow: 4px 5px blue;
+    marquee width: 300px; overflow:checked;
+    white-space: inherit;
+    }
+h1{
+    background-color: chartreuse;
+    color: maroon;
+    text-emphasis: inherit;
+    text-shadow: 0cqmin;
+    border-style:dashed;
+}
+h3{
+    border: 20px 40px 30px 60px;
+    border-top-color: darkgreen;
+    color: yellowgreen;
+    background-color: darkred;
+    margin-right: 50px;
+    margin-left: 50px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    padding-left: 60px;
+}
+https{ 
+    background-color: brown;
+    font-style: block algerian;
+    
+}
+marquee{
+padding-left:80px ;
+}
+img{
+    width: 300px;
+    height: 450px;
+}
+div{
+    color: bisque;
+    background-color: black;
+    background-image: -moz-element(blue);
+}
+img{
+    text-decoration: line-through black;
+    text-transform: uppercase;
+    text-box: 20px 30px 20px 10px;
+    color: darkgreen;
+}
+.second{
+    text-box: 2px blue;
+    text-shadow: 2px 3px blue;
+}
+body{
+    border-style:dotted;
+}
+#one{background-color: red;
+    text-emphasis: bold;
+    text-transform: 5px;
+}
+#two{
+    text-size-adjust: 3px;
+    color: goldenrod;
+}
+.a{
+    width: 5px;
+    height: 5px;
+}
+header{
+    text-align: center;
+    text-emphasis: bold;
+}
+footer{
+    text-align: center;
+    color: orangered;
+}
+mark{
+    color: green;
+    background-color: blue;
+}
